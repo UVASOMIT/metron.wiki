@@ -18,3 +18,4 @@ Metron can attempt to autoload all of the components in your application without
 
 `<body data-m-root="" data-m-autoload="false">`
 
+If you are overriding autoloads in other pages, it's a good practice to explicitly set this to true for readability.

@@ -1,5 +1,3 @@
-# Getting Started
-
 ### Setup
 
 After installing metron, include the necessary files in your web page. The code block below assumes your Bower components are installed in a `static` folder:

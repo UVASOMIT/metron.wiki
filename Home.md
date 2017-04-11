@@ -1,5 +1,5 @@
 # metron v2
-Lightweight JavaScript convenience library (written in TypeScript).
+Lightweight JavaScript convenience library and framework (written in TypeScript).
 
 Helper functions can be found in the metron.extenders.ts file. The full library contains elements for a lightweight front end framework.
 

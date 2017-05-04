@@ -7,4 +7,4 @@ This repo contains the development branch.
 
 ### Installation
 
-Modules have not yet been published for Bower or npm, but you can install metron using `bower install https://github.com/szul/metron.git` in your web application.
+Modules have not yet been published for Bower or npm, but you can install metron using `bower install https://github.com/metronical/metron.git` in your web application.

@@ -15,3 +15,7 @@ From npm:
 
 From Bower using the source:
 `bower install https://github.com/metronical/metron.git --save`
+
+#### Important Note
+
+We recommend npm for package management, as it stands right now. Although Bower is easy to use, it sounds like it may be getting deprecated.
